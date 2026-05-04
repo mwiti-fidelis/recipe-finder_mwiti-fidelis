@@ -1,21 +1,5 @@
 import { useState, useEffect } from 'react'
 
-import { SpeedInsights } from '@vercel/speed-insights/next';
- 
-export default function RootLayout({ children }) {
-  return (
-    <html lang="en">
-      <head>
-        <title>Next.js</title>
-      </head>
-      <body>
-        {children}
-        <SpeedInsights />
-      </body>
-    </html>
-  );
-}
-
 function App() {
   // Theme state for dark/light mode
   const [theme, setTheme] = useState(() => {
